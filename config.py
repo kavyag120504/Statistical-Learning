@@ -33,11 +33,10 @@ class CFG:
     RESULTS     = os.path.join(HERE, "results")              # CSV / md tables
     FIGURES     = os.path.join(HERE, "figures")              # PDF + PNG plots
 
-    # --- the four tasks (kept SEPARATE, never merged) -------------- #
-    # label == 1 means "active / positive" in every one of these files
-    # (verified in split.py and stated in the README).
-    DATASETS      = ["toxicity", "acp", "neuropeptide", "ace"]
-    DEBUG_FIRST   = ["toxicity", "acp"]   # small sets used to debug the pipeline
+    # --- tasks ----------------------------------------------------- #
+    # Set to mrsa (Anti-MRSA task with short peptides, as specified by supervisor)
+    DATASETS      = ["mrsa"]
+    DEBUG_FIRST   = ["mrsa"]
 
     # --- reproducibility ------------------------------------------- #
     SEEDS        = [0, 1, 2, 3, 4]        # 5 seeds -> report mean +/- std
